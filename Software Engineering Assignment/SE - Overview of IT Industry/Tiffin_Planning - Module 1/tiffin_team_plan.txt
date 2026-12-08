@@ -1,0 +1,43 @@
+1. Tiffin Booking App Name -> " Tiffin Box "
+   
+   Two tasks for each of the five roles:
+	(i) Developer : Creates daily meal menu page for customers with prices and functionality for admin to update it 
+		      : Develops "Add to cart", "quantity", "enable location and store address for delivery", "payment options" and other functionalities for customer
+	(ii) Tester : Tests whether all the functionalities developed such as "add to cart", "payment option" etc works properly or not
+		    : Verify each and every scenario possible if any problem is there, tester will contact developer to rectify it
+	(iii) Designer : Choose colors, layout, font for menu page
+		       : Design app in such a way that any user can conveniently use it 
+	(iv) Data Analyst : Collects data from each user
+			  : Data such as most ordered tiffin, least ordered tiffin, reviews from customers are analysed
+	(v) AI Engineer : Creates AI chatbot for customers 
+			: Suggestion of meals according to customer requirement or past orders
+
+2. Emerging Jobs 
+
+   AI/ML Engineer — builds intelligent applications and recommendation systems.
+   Cybersecurity Analyst — protects apps, networks and customer information from attacks.
+   Cloud Engineer — designs and maintains scalable cloud infrastructure.
+   Data Engineer — builds pipelines that collect, clean and organise data for analysis.
+   Robotics and Automation Engineer — develops automated systems for manufacturing and operations.
+
+   (vi) Cybersecurity Analyst - Protects customer details, payment information from hackers
+
+3.                            |  Zoho                     |  TCS                        |  Tiffin Box                   |
+                              |  (Product Company)        |  (Service Company)          |                               |
+  -----------------------------------------------------------------------------------------------------------------------
+    Who pays them             | Businesses which uses Zoho| Client organization pay     | Customers                     |
+                              | products                  | for services                |                               |
+  -----------------------------------------------------------------------------------------------------------------------
+    What they sell/deliver    | Software product and      | Technology services &       | Meal plans, order booking,    |
+                              | subscription              | project work                | delivery                      |
+  -----------------------------------------------------------------------------------------------------------------------
+    A typical work item       | Add a feature to Zoho     | Build or maintain a         | Update the Sunday Meal menu   |
+                              | products                  | client’s system             |                               |
+  -----------------------------------------------------------------------------------------------------------------------
+
+4. Team Tools
+   
+   GitHub: Changes in Sunday special menu
+   Slack: Customer requires new changes in Sunday special menu 
+   Jira: Keep track of Sunday special menu feature
+   

@@ -1,0 +1,232 @@
+<mxfile host="app.diagrams.net" pages="4">
+  <diagram name="Kanban Board" id="T4aTHrkmceQFMRzC-l70">
+    <mxGraphModel dx="3233" dy="1597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="kHZqqX9VsTD7djqU53LW-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="790" width="210" x="53" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-2" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;u&gt;Tiffin Box - Kanban Board&lt;/u&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="60" width="400" x="214" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="790" width="210" x="309" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="790" width="210" x="564" y="121" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;TO&amp;nbsp; DO&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="98" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;IN PROGRESS&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="355" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;b&gt;DONE&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="621" y="151" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="As a customer, I want to create account so that I can place order using my details" vertex="1">
+          <mxGeometry height="100" width="180" x="71" y="261" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;As a customer, I want to browse the weekly tiffin menu so that I can choose my meal&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="71" y="387" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="As a customer, I want to view meal ingredients so that I can select food that suits me" vertex="1">
+          <mxGeometry height="100" width="180" x="68" y="513" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="As a customer, I want to save a delivery address so that my tiffin reaches the right place" vertex="1">
+          <mxGeometry height="100" width="180" x="71" y="642" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="As a customer, I want to pay online so that I can complete my order conveniently" vertex="1">
+          <mxGeometry height="100" width="180" x="71" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;As a customer, I want to choose a delivery time slot so that my meal arrives when I am available&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="325" y="271" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;As a kitchen manager, I want to update meal availability so that customers only order meals that can be prepared&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="581" y="281" as="geometry" />
+        </mxCell>
+        <mxCell id="kHZqqX9VsTD7djqU53LW-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff)); text-decoration-line: inherit;&quot;&gt;As a customer, I want to track my order status so that I know when my tiffin is on its way&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="180" x="325" y="401" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="wMyKwpPxjxGvsvn-5FM_" name="SDLC map">
+    <mxGraphModel dx="2212" dy="1093" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="itZM4mNUjS8oYYI6yehI-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;SDLC MAP&lt;br&gt;&lt;span style=&quot;font-size: 16px;&quot;&gt;Story: As a customer, I want to browse the weekly tiffin menu so that I can choose my meals.&lt;/span&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="150" width="424" x="184" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="54" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="474" y="167" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="474" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="54" y="494" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="64" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="200" width="300" x="474" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-8" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;1. Requirement&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; text-align: center; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Talk to customers and list the menu details they need: meal name, description, price and day.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="74" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-9" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;2. Design&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; text-align: center;&quot;&gt;Create a weekly menu screen layout with day filters and meal cards.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="498" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-10" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;3. Development&lt;/h1&gt;&lt;p style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;text-align: center; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;B&lt;/span&gt;&lt;span style=&quot;font-size: 14px; text-align: center; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;uild the menu page and connect it to the weekly meals data from the backend.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="498" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-11" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;4. Testing&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; text-align: center;&quot;&gt;Check that each day shows the correct meals, prices and descriptions on desktop and mobile&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="84" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-12" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;5. Deployment&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; text-align: center;&quot;&gt;Publish the menu feature to the TiffinTrail website and verify it loads in production.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="84" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-13" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;6. Maintenance&lt;/h1&gt;&lt;p&gt;&lt;span style=&quot;font-size: 14px; text-align: center;&quot;&gt;Update menu data each week and fix any reported display or loading issues.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="150" width="260" x="498" y="875" as="geometry" />
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-14" edge="1" parent="1" source="itZM4mNUjS8oYYI6yehI-2" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="itZM4mNUjS8oYYI6yehI-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="434" y="390" as="sourcePoint" />
+            <mxPoint x="484" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-15" edge="1" parent="1" source="itZM4mNUjS8oYYI6yehI-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="itZM4mNUjS8oYYI6yehI-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="434" y="390" as="sourcePoint" />
+            <mxPoint x="484" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-16" edge="1" parent="1" source="itZM4mNUjS8oYYI6yehI-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="itZM4mNUjS8oYYI6yehI-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="434" y="680" as="sourcePoint" />
+            <mxPoint x="484" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-17" edge="1" parent="1" source="itZM4mNUjS8oYYI6yehI-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="itZM4mNUjS8oYYI6yehI-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="434" y="680" as="sourcePoint" />
+            <mxPoint x="484" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="itZM4mNUjS8oYYI6yehI-18" edge="1" parent="1" source="itZM4mNUjS8oYYI6yehI-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=-0.006;entryY=0.549;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="itZM4mNUjS8oYYI6yehI-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="434" y="680" as="sourcePoint" />
+            <mxPoint x="484" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sQcgse7uU18tm_9WHdZm" name="Method choice">
+    <mxGraphModel dx="6305" dy="3115" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="F809XfJcRTkS42oK_6s6-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;u&gt;&lt;font style=&quot;font-size: 48px;&quot;&gt;METHOD CHOICE&lt;/font&gt;&lt;/u&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="50" width="430" x="993" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 48px;&quot;&gt;Waterfall - 6 phases&lt;/font&gt;" vertex="1">
+          <mxGeometry height="108" width="2240" x="113" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;1. REQUIREMENT&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Gather and document all 8 stories&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="287" width="340" x="43" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;2. DESIGN&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Plan screens, database and system architecture&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="287" width="340" x="445" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 36px;&quot;&gt;3. DEVELOPMENT&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Build all features according to approved design&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="281" width="340" x="864" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;&quot;&gt;&lt;span style=&quot;font-size: 36px;&quot;&gt;4. TESTING&lt;/span&gt;&lt;br&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Test all features and fix all defects, bugs&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="287" width="340" x="1285" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;5. DEPLOYMENT&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Release the completed app to your customer&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="274" width="340" x="1702" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;6. MAINTENANCE&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Monitor the app and provide updates and fixes&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="274" width="340" x="2098" y="269" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-9" edge="1" parent="1" source="F809XfJcRTkS42oK_6s6-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="F809XfJcRTkS42oK_6s6-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1203" y="397" as="sourcePoint" />
+            <mxPoint x="1253" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-10" edge="1" parent="1" source="F809XfJcRTkS42oK_6s6-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="F809XfJcRTkS42oK_6s6-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1203" y="397" as="sourcePoint" />
+            <mxPoint x="1253" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-11" edge="1" parent="1" source="F809XfJcRTkS42oK_6s6-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="F809XfJcRTkS42oK_6s6-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1203" y="397" as="sourcePoint" />
+            <mxPoint x="1253" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-12" edge="1" parent="1" source="F809XfJcRTkS42oK_6s6-6" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="F809XfJcRTkS42oK_6s6-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1203" y="397" as="sourcePoint" />
+            <mxPoint x="1253" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-13" edge="1" parent="1" source="F809XfJcRTkS42oK_6s6-7" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="F809XfJcRTkS42oK_6s6-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="1203" y="397" as="sourcePoint" />
+            <mxPoint x="1253" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 48px;&quot;&gt;Agile&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="115" width="2240" x="113" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;span style=&quot;font-size: 36px;&quot;&gt;Sprint 1 - Week 1&lt;/span&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;1. Create customer account&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;2. Browse weekly menu&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;3. View meal ingredients&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="380" width="658" x="53" y="751" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;Sprint 2 - Week 2&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;4. Save delivery address&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;5. Pay online&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;6. Choose delivery time slot&lt;/font&gt;&lt;span style=&quot;font-size: 24px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="380" width="658" x="895" y="747" as="geometry" />
+        </mxCell>
+        <mxCell id="F809XfJcRTkS42oK_6s6-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 36px;&quot;&gt;Sprint 3 - Week 3&lt;/font&gt;&lt;div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 24px;&quot;&gt;7. Track order status&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;span style=&quot;font-size: 24px;&quot;&gt;8.&amp;nbsp; update meal availability&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="380" width="658" x="1737" y="747" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ewFs1Ir-WfRsRSc4lmKd" name="Scrum Team">
+    <mxGraphModel dx="2627" dy="1298" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="6obpgn0sesycLgLnYVD9-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;align=center;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;font style=&quot;font-size: 36px;&quot;&gt;ScrumTeam&lt;/font&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="50" width="401" x="211" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6obpgn0sesycLgLnYVD9-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Sprint 1 - Week 1&lt;/font&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;1. Create customer account&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;&quot; size=&quot;3&quot;&gt;2. Browse weekly menu&lt;/font&gt;&lt;/div&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;&quot; size=&quot;3&quot;&gt;3. View meal ingredients&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="340" x="242" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="6obpgn0sesycLgLnYVD9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Product Owner&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Dev&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Prioritise the account creation story first because customers need an account before ordering&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="363.5" x="28" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="6obpgn0sesycLgLnYVD9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Scrum Team&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Krisha&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Schedules a short daily Scrum meeting and removes a blocker caused by unclear task ownership&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="363.5" x="435" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="6obpgn0sesycLgLnYVD9-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Development Team&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;Ivansh&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Chooses to build the customer registration form and its input validation&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="363.5" x="28" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="6obpgn0sesycLgLnYVD9-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;Development Team&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 24px;&quot;&gt;Hetvi&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Chooses the menu-card layout and connect it to sample weekly menu data&lt;/span&gt;&lt;span style=&quot;font-size: 24px;&quot;&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="310" width="363.5" x="434" y="702" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

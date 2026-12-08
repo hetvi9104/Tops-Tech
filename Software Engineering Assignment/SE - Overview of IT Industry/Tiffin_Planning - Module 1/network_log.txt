@@ -1,0 +1,127 @@
+1. nslookup: "name server lookup"
+              : It is a command-line tool that asks Domain Name System (DNS) servers for information like IP addresses, domain names, and DNS records
+ 
+   (i)amazon.in
+      Output:
+		C:\Users\hetvi>nslookup amazon.in
+		Server:  reliance.reliance
+		Address:  2405:201:2000:919b::c0a8:1d01
+
+		Non-authoritative answer:
+		Name:    amazon.in
+		Addresses:  3.253.168.43 (IPv4 address)
+          		    3.253.170.100 (IPv4 address)
+          		    3.253.176.101 (IPv4 address)
+
+   (ii)wordpress.org
+       Output:
+		C:\Users\hetvi>nslookup wordpress.org
+		Server:  reliance.reliance
+		Address:  2405:201:2000:919b::c0a8:1d01
+
+		Non-authoritative answer:
+		Name:    wordpress.org
+		Addresses:  2620:109:b00a::4206:2afc (IPv6 address)
+          		 :  66.6.42.252 (IPv4 address)
+
+   (iii)www.youtube.com
+        Output:
+		C:\Users\hetvi>nslookup www.youtube.com
+		Server:  reliance.reliance
+		Address:  2405:201:2000:919b::c0a8:1d01
+
+		Non-authoritative answer:
+		Name:    www.youtube.com
+		Addresses:  2001:4860:482a:400:: (IPv6 address)
+          		    2001:4860:482c:400:: (IPv6 address)
+          		    2001:4860:4828:400:: (IPv6 address)
+          		    2001:4860:4826:400:: (IPv6 address)
+          		    2001:4860:482d:400:: (IPv6 address)
+          		    2001:4860:4829:400:: (IPv6 address)
+          		    2001:4860:4827:400:: (IPv6 address)
+              		    2001:4860:482b:400:: (IPv6 address)
+          		    142.251.150.4 (IPv4 address)
+          		    142.251.154.4 (IPv4 address)
+          		    142.251.153.4 (IPv4 address)
+          		    142.251.155.4 (IPv4 address)
+          		    142.251.157.4 (IPv4 address)
+          		    142.251.152.4 (IPv4 address)
+          		    142.251.156.4 (IPv4 address)
+          		    142.251.151.4 (IPv4 address)
+
+   (iv)www.india.gov.in
+       Output:
+		C:\Users\hetvi>nslookup www.india.gov.in
+		Server:  reliance.reliance
+		Address:  2405:201:2000:919b::c0a8:1d01
+
+		Non-authoritative answer:
+		Name:    a510.dscb.akamai.net
+		Addresses:  2600:140f:1c00::b854:e8eb (IPv6 address)
+          		    2600:140f:1c00::1740:8cba (IPv6 address)
+          		    49.44.138.146 (IPv4 address)
+          		    49.44.138.145 (IPv4 address)
+		Aliases:  www.india.gov.in
+          		  www.india.gov.in.edgesuite.net
+
+   (v)github.com
+      Output:
+		C:\Users\hetvi>nslookup github.com
+		Server:  reliance.reliance
+		Address:  2405:201:2000:919b::c0a8:1d01
+
+		Non-authoritative answer:
+		Name:    github.com
+		Address:  20.207.73.82 (IPv4 address)
+
+2. DNS hierarchy:
+  DNS (Domain Name System) is a hierarchical, distributed naming system that translates human-readable domain names (like example.com) into numerical IP addresses (like 192.0.2.1) so devices can locate and connect to each other on a network.
+
+   (i)amazon.in
+   -> .
+      .in
+      amazon.in
+
+   (ii)wordpress.org
+   -> .
+      .org
+      wordpress.org
+
+   (iii)www.youtube.com
+   -> .
+      .com
+      youtube.com
+      www.youtube.com
+
+   (iv)www.india.gov.in
+   -> .in
+      .gov.in
+      .india.gov.in
+      www.india.gov.in
+
+   (v)github.com
+   -> .
+      .com
+      github.com
+
+3. Browser network log:
+
+    Website: https://example.com
+
+         | Request name                   | Method | Status        | Type     |
+   ----------------------------------------------------------------------------
+   (I)   |https://wordpress.org/          | GET    | 200 OK        | document |
+   (II)  |https://s.w.org/favicon.ico?2   | GET    | 200 OK        | x-icon   |
+   (III) |https://wordpress.org/abc123    | GET    | 404 not found | document |
+  -----------------------------------------------------------------------------
+
+4. Tiffin network map:
+
+          | Case                                     | Protocol  | Status code                |
+   --------------------------------------------------------------------------------------------
+   (I)    | open menu page                           | HTTPS     | 200 OK                     |
+   (II)   | open a deleted meal page                 | HTTPS     | 404 not found              |
+   (III)  | place an order while the server crashes  | HTTPS     | 500 internal server error  |
+   (IV)   | send the confirmation email              | SMTP      | none                       |
+   (V)    | upload meal photos                       | FTP       | none                       |
+   --------------------------------------------------------------------------------------------
