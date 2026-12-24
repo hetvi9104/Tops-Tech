@@ -1,0 +1,13 @@
+1. runtime error by removing the & from one scanf 
+-> BEFORE -> Debug - Enter vehicle type (T-two-wheeler, F-four-wheeler): F 
+
+2. logic error by charging the first hour, run it with F and 3 hours
+-> BEFORE -> Debug - Enter vehicle type (T-two-wheeler, F-four-wheeler): F
+             Enter Parked hours: 3
+             Debug - Fees for Four wheeler parked for 3 hours: 90
+
+*AFTER 
+-> Enter vehicle type (T-two-wheeler, F-four-wheeler): F
+Enter Parked hours: 3
+Fees for Four wheeler parked for 3 hours: 60
+

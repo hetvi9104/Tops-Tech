@@ -1,0 +1,55 @@
+******Test Case 1:******
+
+Input: 1.5 GB per day for 28 days
+Flowchart: 
+1. Start
+2. Define Plan A: Rs.199, 28 days, 1.5 GB/day
+3. Define Plan B: Rs.299, 28 days, 2 GB/day
+4. Define Plan C: Rs.399, 56 days, 1.5 GB/day
+5. Input daily data need in GB
+6. Input required recharge days
+7. Data need <= 0 OR days <= 0? - No
+8. Create empty list of suitable plans
+9. Does Plan A meet both requirements? - Yes
+10. Add Plan A to suitable plans
+11. Does Plan B meet both requirements? - Yes
+12. Add Plan B to suitable plans
+13. Does Plan C meet both requirements? - Yes
+14. Add Plan C to suitable plans
+15. Is suitable plans list empty? - No
+16. Choose suitable plan with lowest price
+17. Display selected plan price, validity and daily data
+18. End
+
+Result: 
+Selected Plan A
+Price = Rs.199
+Validity = 28 days
+Daily Data = 1.5 GB
+
+
+
+******Test Case 2:******
+
+Input: 10 GB per day for 28 days
+Flowchart:
+1. Start
+2. Define Plan A: Rs.199, 28 days, 1.5 GB/day
+3. Define Plan B: Rs.299, 28 days, 2 GB/day
+4. Define Plan C: Rs.399, 56 days, 1.5 GB/day
+5. Input daily data need in GB
+6. Input required recharge days
+7. Data need <= 0 OR days <= 0? - No
+8. Create empty list of suitable plans
+9. Does Plan A meet both requirements? - No
+10. Skip Plan A
+11. Does Plan B meet both requirements? - No
+12. Skip Plan B
+13. Does Plan C meet both requirements? - No
+14. Skip Plan C
+15. Is suitable plans list empty? - Yes
+16. Display: No available plan fits your requirements
+17. End
+
+Result:
+No available plan fits your requirements

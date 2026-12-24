@@ -1,0 +1,14 @@
+1. for semicolon
+->parking_fee_bugs.c: In function 'main':
+parking_fee_bugs.c:7:5: error: expected '=', ',', ';', 'asm' or '__attribute__' before 'int'
+     int f;
+
+2.for misspelt variable name
+->parking_fee_bugs.c: In function 'main':
+parking_fee_bugs.c:10:18: error: 'vt' undeclared (first use in this function)
+     scanf("%c", &vt);
+
+3. for missing closing brace
+->parking_fee_bugs.c: In function 'main':
+parking_fee_bugs.c:18:9: error: expected '}' before 'else'
+         else{

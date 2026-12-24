@@ -1,0 +1,8 @@
+101 ocean1 het 12 12 12
+102 ocean2 - 0 0 0
+103 ocean3 hetvi 22 12 2026
+104 ocean4 - 0 0 0
+105 ocean5 - 0 0 0
+106 ocean6 hetvi 22 12 2026
+107 ocean7 - 0 0 0
+108 ocean8 - 0 0 0

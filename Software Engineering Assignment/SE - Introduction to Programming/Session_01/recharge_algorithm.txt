@@ -1,0 +1,19 @@
+Mobile Recharge Plan Numbered Algorithm
+
+1.  Start
+2.  Plan A: 199 Rs, valid for 28 days, 1.5 GB data/day
+3.  Plan B: 299 Rs, valid for 28 days, 2 GB data/day
+4.  Plan C: 399 Rs, valid for 56 days, 1.5 GB data/day
+5.  Ask user to enter their daily data need in GB
+6.  Ask user to enter number of days they need the recharge
+7.  IF the daily data need or days needed is less than or equal to zero, display “Please enter valid positive values” and End
+8.  Check whether Plan A meets both the daily data need and the required days
+9.  IF Plan A fits, add Plan A to the list of suitable plans; ELSE leave it out
+10. Check whether Plan B meets both the daily data need and the required days
+11. IF Plan B fits, add Plan B to the list of suitable plans; ELSE leave it out
+12. Check whether Plan C meets both the daily data need and the required days
+13. IF Plan C fits, add Plan C to the list of suitable plans; ELSE leave it out
+14. IF the list of suitable plans is empty, display “No available plan fits your requirements”
+15. ELSE choose the suitable plan with the lowest price
+16. Display the selected plan's price, validity, and daily data
+17. End
